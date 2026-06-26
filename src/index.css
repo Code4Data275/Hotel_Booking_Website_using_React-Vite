@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+:root {
+  --font-lato: 'Lato', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+  --font-merriweather: 'Merriweather', serif;
+}
+
+@keyframes fadeSlide{
+  from{
+    transform: translateX(-40px);
+    opacity: 0;
+  }to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp{
+  from{
+    transform: translateY(-40px);
+    opacity: 0;
+  }to{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width:750px){
+  .header{
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .nav-wrap{
+    width:100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .book-btn{
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .title{
+    display: block;
+    font-size: 1.1rem;
+  }
+
+  .subtitle{
+    display: block;
+    font-size: 1.1rem;
+  }
+}
+
+.react-calendar {
+  width: 100%;
+  border: 2px solid black;
+}
+
+/* Navigation Bar */
+.react-calendar__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+}
+
+.react-calendar__navigation button {
+  min-width: 44px;
+  background: none;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  font-weight: bold;
+}
+
+.react-calendar__month-view__days {
+  display: grid !important;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.react-calendar__tile {
+  border: 1px solid #d1d5db !important;
+  min-height: 90px !important;
+
+  display: flex !important;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.react-calendar__tile--active {
+  background: #92400e !important;
+  color: white !important;
+}
+
+.react-calendar__tile:hover {
+  background: #fef3c7;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: #9ca3af !important;
+  opacity: 0.4;
+}
+
+.booked-date {
+  opacity: 0.3;
+  background-color: #ddd !important;
+}
+
+.selected-range {
+    background-color: #92400e !important;
+    color: white !important;
+}

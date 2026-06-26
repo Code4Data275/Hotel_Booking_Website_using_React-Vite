@@ -1,0 +1,60 @@
+import { useNavigate } from "react-router-dom";
+
+const Glimpse = () => {
+    const navigate = useNavigate();
+
+    const images = [
+        "/assets/Gallery-3.jpg",
+        "/assets/Gallery-2.jpg",
+        "/assets/swimming_pool.jpg",
+        "/assets/Gallery-1.jpg",
+    ];
+
+    return (
+        <>
+            <section className="bg-black py-16 px-6">
+
+                <div className="max-w-7xl mx-auto">
+
+                    <div className="text-center mb-12">
+                        <h2 className="text-white text-3xl sm:text-4xl lg:text-5xl font-(family-name:--font-merriweather) font-bold animate-[fadeSlide_0.9s_ease-out_1]">
+                            Glimpses of Paradise
+                        </h2>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        {images.map((image, index) => (
+                            <div
+                                key={index}
+                                className="overflow-hidden rounded-2xl shadow-lg shadow-white/20"
+                            >
+                                <img
+                                    src={image}
+                                    alt={`Gallery ${index + 1}`}
+                                    className="w-full h-64 sm:h-72 lg:h-80 object-cover hover:scale-110 duration-500 animate-[fadeSlide_0.9s_ease-out_1]"
+                                />
+                            </div>
+                        ))}
+
+                    </div>
+
+                    <div className="flex justify-center mt-12">
+
+                        <button
+                            className="bg-white text-black px-8 py-3 rounded-full hover:brightness-75 duration-300 animate-[fadeUp_0.9s_ease-out_1]"
+                            onClick={() => navigate("/gallery")}
+                        >
+                            View Full Gallery
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </>
+    );
+};
+
+export default Glimpse;
