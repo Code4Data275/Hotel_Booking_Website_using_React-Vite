@@ -9,9 +9,9 @@ const rooms = [
       "Experience a peaceful stay surrounded by nature. Ideal for couples looking for comfort and relaxation.",
 
     images: [
-      "/assets/rooms/pool1.jpg",
-      "/assets/rooms/pool2.jpg",
-      "/assets/rooms/pool3.jpg",
+      "./assets/rooms/pool1.jpg",
+      "./assets/rooms/pool2.jpg",
+      "./assets/rooms/pool3.jpg",
     ],
 
     amenities: [
@@ -31,9 +31,9 @@ const rooms = [
       "Enjoy premium interiors with extra comfort, beautiful surroundings and a memorable stay.",
 
     images: [
-      "/assets/rooms/premium1.jpg",
-      "/assets/rooms/premium2.jpg",
-      "/assets/rooms/premium3.jpg",
+      "./assets/rooms/premium1.jpg",
+      "./assets/rooms/premium2.jpg",
+      "./assets/rooms/premium3.jpg",
     ],
 
     amenities: [
@@ -53,9 +53,9 @@ const rooms = [
       "Spacious accommodation perfect for families and groups looking for a relaxing holiday.",
 
     images: [
-      "/assets/rooms/family1.jpg",
-      "/assets/rooms/family2.jpg",
-      "/assets/rooms/family3.jpg",
+      "./assets/rooms/family1.jpg",
+      "./assets/rooms/family2.jpg",
+      "./assets/rooms/family3.jpg",
     ],
 
     amenities: [

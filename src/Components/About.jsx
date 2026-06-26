@@ -25,7 +25,7 @@ const About = () => {
 
                         <div className="w-full max-w-md lg:max-w-xl rounded-2xl overflow-hidden">
                             <img
-                                src="/assets/wooden_huts.jpg"
+                                src="./assets/wooden_huts.jpg"
                                 alt="Wooden huts"
                                 className="w-full h-[280px] sm:h-[400px] lg:h-[520px] object-cover brightness-50 hover:brightness-100 hover:scale-105 duration-500"
                             />

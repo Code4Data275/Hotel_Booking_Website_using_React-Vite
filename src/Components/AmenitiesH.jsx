@@ -19,7 +19,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="/assets/tree.png"
+                            src="./assets/tree.png"
                             alt="Tree"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -38,7 +38,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="/assets/pool.png"
+                            src="./assets/pool.png"
                             alt="Pool"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -57,7 +57,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="/assets/wi-fi.png"
+                            src="./assets/wi-fi.png"
                             alt="WiFi"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -76,7 +76,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="/assets/coffee.png"
+                            src="./assets/coffee.png"
                             alt="Coffee"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />

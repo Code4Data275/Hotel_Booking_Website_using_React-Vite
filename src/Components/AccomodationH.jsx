@@ -39,7 +39,7 @@ const AccomodationH = () => {
                         <div className="relative group overflow-hidden rounded-2xl h-72 sm:h-96">
 
                             <img
-                                src="/assets/wooden_huts.jpg"
+                                src="./assets/wooden_huts.jpg"
                                 alt="Premium Wooden Cottage"
                                 className="w-full h-full object-cover brightness-75 group-hover:scale-110 duration-500"
                             />
@@ -67,7 +67,7 @@ const AccomodationH = () => {
                         <div className="relative group overflow-hidden rounded-2xl h-72 sm:h-96">
 
                             <img
-                                src="/assets/pool_side.jpg"
+                                src="./assets/pool_side.jpg"
                                 alt="Pool Side Hut"
                                 className="w-full h-full object-cover brightness-75 group-hover:scale-110 duration-500"
                             />

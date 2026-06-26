@@ -4,10 +4,10 @@ const Glimpse = () => {
     const navigate = useNavigate();
 
     const images = [
-        "/assets/Gallery-3.jpg",
-        "/assets/Gallery-2.jpg",
-        "/assets/swimming_pool.jpg",
-        "/assets/Gallery-1.jpg",
+        "./assets/Gallery-3.jpg",
+        "./assets/Gallery-2.jpg",
+        "./assets/swimming_pool.jpg",
+        "./assets/Gallery-1.jpg",
     ];
 
     return (

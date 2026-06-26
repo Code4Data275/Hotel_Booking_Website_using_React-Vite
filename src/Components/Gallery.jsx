@@ -2,15 +2,15 @@ import { useState } from "react";
 
 const Gallery = () => {
     const galleryImages = [
-        { id: 1, src: "../assets/room-1.jpg", category: "Rooms" },
-        { id: 2, src: "../assets/room-2.jpg", category: "Rooms" },
-        { id: 3, src: "../assets/room-3.jpg", category: "Rooms" },
-        { id: 4, src: "../assets/room-4.jpg", category: "Rooms" },
-        { id: 5, src: "../assets/swimming_pool.jpg", category: "Pool" },
-        { id: 6, src: "../assets/entrance-1.jpg", category: "Entrance" },
-        { id: 7, src: "../assets/entrance-2.jpg", category: "Entrance" },
-        { id: 8, src: "../assets/ground-1.jpg", category: "Garden" },
-        { id: 9, src: "../assets/ground-2.jpg", category: "Garden" },
+        { id: 1, src: "./assets/room-1.jpg", category: "Rooms" },
+        { id: 2, src: "./assets/room-2.jpg", category: "Rooms" },
+        { id: 3, src: "./assets/room-3.jpg", category: "Rooms" },
+        { id: 4, src: "./assets/room-4.jpg", category: "Rooms" },
+        { id: 5, src: "./assets/swimming_pool.jpg", category: "Pool" },
+        { id: 6, src: "./assets/entrance-1.jpg", category: "Entrance" },
+        { id: 7, src: "./assets/entrance-2.jpg", category: "Entrance" },
+        { id: 8, src: "./assets/ground-1.jpg", category: "Garden" },
+        { id: 9, src: "./assets/ground-2.jpg", category: "Garden" },
     ];
 
     const [activeCategory, setActiveCategory] = useState("All");
