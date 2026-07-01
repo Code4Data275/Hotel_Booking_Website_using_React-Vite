@@ -1,13 +1,17 @@
 import { useNavigate } from "react-router-dom";
+import Gallery_3 from "../assets/Gallery-3.jpg";
+import Gallery_2 from "../assets/Gallery-2.jpg";
+import swimming_pool from "../assets/swimming_pool.jpg";
+import Gallery_1 from "../assets/Gallery-1.jpg";
 
 const Glimpse = () => {
     const navigate = useNavigate();
 
     const images = [
-        "./assets/Gallery-3.jpg",
-        "./assets/Gallery-2.jpg",
-        "./assets/swimming_pool.jpg",
-        "./assets/Gallery-1.jpg",
+        Gallery_3,
+        Gallery_2,
+        swimming_pool,
+        Gallery_1,
     ];
 
     return (

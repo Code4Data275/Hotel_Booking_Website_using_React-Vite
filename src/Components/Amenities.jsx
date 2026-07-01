@@ -1,32 +1,40 @@
+import pool from "../assets/pool.png";
+import tree from "../assets/tree.png";
+import car from "../assets/car.png";
+import power from "../assets/power.png";
+import house_clean from "../assets/house-clean.png";
+import secure from "../assets/secure.png";
+import pool2 from "../assets/pool-2.jpg";
+
 const Amenities = () => {
     const amenities = [
         {
-            img: "./assets/pool.png",
+            img: pool,
             title: "Swimming Pool",
             desc: "Crystal clear pool maintained daily. Perfect for a refreshing dip or lounging by the water."
         },
         {
-            img: "./assets/tree.png",
+            img: tree,
             title: "Lush Gardens",
             desc: "Beautifully landscaped gardens with walking paths, tropical plants, and peaceful sit-out areas."
         },
         {
-            img: "./assets/car.png",
+            img: car,
             title: "Free Parking",
             desc: "Secure and spacious parking area available for all our guests within the resort premises."
         },
         {
-            img: "./assets/power.png",
+            img: power,
             title: "Power Backup",
             desc: "24/7 power backup generator ensures your comfort is never interrupted."
         },
         {
-            img: "./assets/house-clean.png",
+            img: house_clean,
             title: "Daily Housekeeping",
             desc: "Our dedicated staff ensures your room and surroundings are spotlessly clean every day."
         },
         {
-            img: "./assets/secure.png",
+            img: secure,
             title: "Secure & Safe",
             desc: "CCTV surveillance and 24-hour security personnel ensure a safe stay."
         }
@@ -92,7 +100,7 @@ const Amenities = () => {
                     <div className="relative mt-16 rounded-3xl overflow-hidden">
 
                         <img
-                            src="./assets/pool-2.jpg"
+                            src={pool2}
                             alt=""
                             className="w-full h-64 sm:h-80 md:h-[450px] object-cover brightness-50"
                         />

@@ -1,3 +1,4 @@
+import wooden_huts from "../assets/wooden_huts.jpg";
 const About = () => {
     return (
         <>
@@ -25,14 +26,14 @@ const About = () => {
 
                         <div className="w-full max-w-md lg:max-w-xl rounded-2xl overflow-hidden">
                             <img
-                                src="./assets/wooden_huts.jpg"
+                                src={wooden_huts}
                                 alt="Wooden huts"
                                 className="w-full h-[280px] sm:h-[400px] lg:h-[520px] object-cover brightness-50 hover:brightness-100 hover:scale-105 duration-500"
                             />
                         </div>
 
                         {/* Review Card */}
-                        <div className="absolute top-50 sm:bottom-6 left-1/2 -translate-x-1/2 lg:left-auto lg:right-4 lg:translate-x-0 bg-white rounded-xl shadow-xl p-5 w-[90%] sm:w-[340px] animate-[fadeUp_0.6s_ease-out_1]">
+                        <div className="absolute left-1/2 bottom-0 -translate-x-1/2 translate-y-1/2 lg:left-auto lg:right-8 lg:translate-x-0 bg-white rounded-xl shadow-xl p-5 w-[90%] sm:w-[340px] animate-[fadeUp_0.6s_ease-out_1]">
 
                             <h3 className="text-center text-lg font-semibold font-(family-name:--font-merriweather)">
                                 "Peaceful, beautiful, and <br />

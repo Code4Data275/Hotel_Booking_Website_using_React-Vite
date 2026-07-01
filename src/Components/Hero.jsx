@@ -1,11 +1,15 @@
 import { useNavigate } from "react-router-dom";
+import swimming_pool from '../assets/swimming_pool.jpg';
 
 const Hero = () => {
     const navigate = useNavigate();
 
     return (
         <>
-            <div className="min-h-[100svh] pt-20 flex items-center justify-center bg-[linear-gradient(rgba(255,255,255,0.5),rgba(20,20,20,0.5)),url('/assets/swimming_pool.jpg')] bg-cover bg-center bg-no-repeat flex items-center justify-center px-5 sm:px-8">
+            <div className="min-h-[100svh] pt-20 flex items-center justify-center bg-cover bg-center bg-no-repeat flex items-center justify-center px-5 sm:px-8"
+                style={{
+                    backgroundImage: `linear-gradient(rgba(255,255,255,0.5), rgba(20,20,20,0.5)), url(${swimming_pool})`
+                }}>
 
                 <div className="text-center max-w-3xl">
 

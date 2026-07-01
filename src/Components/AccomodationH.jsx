@@ -1,3 +1,5 @@
+import pool_side from "../assets/pool_side.jpg";
+import wooden_huts from "../assets/wooden_huts.jpg"
 import { useNavigate } from "react-router-dom";
 
 const AccomodationH = () => {
@@ -39,7 +41,7 @@ const AccomodationH = () => {
                         <div className="relative group overflow-hidden rounded-2xl h-72 sm:h-96">
 
                             <img
-                                src="./assets/wooden_huts.jpg"
+                                src={wooden_huts}
                                 alt="Premium Wooden Cottage"
                                 className="w-full h-full object-cover brightness-75 group-hover:scale-110 duration-500"
                             />
@@ -54,10 +56,6 @@ const AccomodationH = () => {
                                     Balcony View • AC • Queen Bed
                                 </p>
 
-                                <p className="mt-4 text-xl text-green-300 opacity-0 group-hover:opacity-100 duration-300">
-                                    From ₹3,500 / night
-                                </p>
-
                             </div>
 
                         </div>
@@ -67,7 +65,7 @@ const AccomodationH = () => {
                         <div className="relative group overflow-hidden rounded-2xl h-72 sm:h-96">
 
                             <img
-                                src="./assets/pool_side.jpg"
+                                src={pool_side}
                                 alt="Pool Side Hut"
                                 className="w-full h-full object-cover brightness-75 group-hover:scale-110 duration-500"
                             />
@@ -82,9 +80,7 @@ const AccomodationH = () => {
                                     Direct Pool Access • Spacious
                                 </p>
 
-                                <p className="mt-4 text-xl text-green-300 opacity-0 group-hover:opacity-100 duration-300">
-                                    From ₹4,000 / night
-                                </p>
+                            
 
                             </div>
 

@@ -1,3 +1,7 @@
+import tree from "../assets/tree.png";
+import pool from "../assets/pool.png";
+import wifi from "../assets/wi-fi.png";
+import coffee from "../assets/coffee.png";
 const AmenitiesH = () => {
     return (
         <>
@@ -19,7 +23,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="./assets/tree.png"
+                            src= {tree}
                             alt="Tree"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -38,7 +42,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="./assets/pool.png"
+                            src={pool}
                             alt="Pool"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -57,7 +61,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="./assets/wi-fi.png"
+                            src={wifi}
                             alt="WiFi"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />
@@ -76,7 +80,7 @@ const AmenitiesH = () => {
                     <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 duration-300">
 
                         <img
-                            src="./assets/coffee.png"
+                            src={coffee}
                             alt="Coffee"
                             className="w-24 h-24 mx-auto p-4 bg-gray-300 rounded-full hover:bg-amber-900 duration-300"
                         />

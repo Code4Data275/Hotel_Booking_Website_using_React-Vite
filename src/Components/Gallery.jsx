@@ -1,16 +1,56 @@
 import { useState } from "react";
-
+import room_1 from "../assets/room-1.jpg";
+import room_2 from "../assets/room-2.jpg";
+import room_3 from "../assets/room-3.jpg";
+import room_4 from "../assets/room-4.jpg";
+import room_5 from "../assets/room-5.jpg";
+import room_6 from "../assets/room-6.jpg";
+import swimming_pool from "../assets/swimming_pool.jpg";
+import pool_3 from "../assets/pool-3.jpg";
+import pool_4 from "../assets/pool-4.jpg";
+import pool_5 from "../assets/pool-5.jpg";
+import pool_6 from "../assets/pool-6.jpg";
+import pool_7 from "../assets/pool-7.jpg";
+import entrance_1 from "../assets/entrance-1.jpg";
+import entrance_2 from "../assets/entrance-2.jpg"
+import entrance_3 from "../assets/entrance-3.jpg";
+import entrance_4 from "../assets/entrance-4.jpg";
+import entrance_5 from "../assets/entrance-5.jpg";
+import entrance_6 from "../assets/entrance-6.jpg";
+import garden_1 from "../assets/garden-1.jpg";
+import garden_2 from "../assets/garden-2.jpg";
+import garden_3 from "../assets/garden-3.jpg";
+import garden_4 from "../assets/garden-4.jpg";
+import garden_5 from "../assets/garden-5.jpg";
+import garden_6 from "../assets/Gallery-1.jpg";
+import garden_7 from "../assets/garden-7.jpg";
 const Gallery = () => {
     const galleryImages = [
-        { id: 1, src: "./assets/room-1.jpg", category: "Rooms" },
-        { id: 2, src: "./assets/room-2.jpg", category: "Rooms" },
-        { id: 3, src: "./assets/room-3.jpg", category: "Rooms" },
-        { id: 4, src: "./assets/room-4.jpg", category: "Rooms" },
-        { id: 5, src: "./assets/swimming_pool.jpg", category: "Pool" },
-        { id: 6, src: "./assets/entrance-1.jpg", category: "Entrance" },
-        { id: 7, src: "./assets/entrance-2.jpg", category: "Entrance" },
-        { id: 8, src: "./assets/ground-1.jpg", category: "Garden" },
-        { id: 9, src: "./assets/ground-2.jpg", category: "Garden" },
+        { id: 1, src: room_1, category: "Rooms" },
+        { id: 2, src: room_2, category: "Rooms" },
+        { id: 3, src: room_3, category: "Rooms" },
+        { id: 4, src: room_4, category: "Rooms" },
+        { id: 5, src: room_5, category: "Rooms" },
+        { id: 6, src: room_6, category: "Rooms" },
+        { id: 7, src: swimming_pool, category: "Pool" },
+        { id: 8, src: pool_4, category: "Pool"},
+        { id: 9, src: pool_3, category: "Pool" },
+        { id: 10, src: pool_5, category: "Pool" },
+        { id: 11, src: pool_6, category: "Pool" },
+        { id: 12, src: pool_7, category: "Pool" },
+        { id: 13, src: entrance_1, category: "Entrance" },
+        { id: 14, src: entrance_2, category: "Entrance" },
+        { id: 15, src: entrance_3, category: "Entrance" },
+        { id: 16, src: entrance_4, category: "Entrance" },
+        { id: 17, src: entrance_5, category: "Entrance" },
+        { id: 18, src: entrance_6, category: "Entrance" },
+        { id: 19, src: garden_1, category: "Garden" },
+        { id: 20, src: garden_2, category: "Garden" },
+        { id: 21, src: garden_3, category: "Garden" },
+        { id: 22, src: garden_4, category: "Garden" },
+        { id: 23, src: garden_5, category: "Garden" },
+        { id: 24, src: garden_6, category: "Garden" },
+        { id: 25, src: garden_7, category: "Garden" }
     ];
 
     const [activeCategory, setActiveCategory] = useState("All");
