@@ -22,7 +22,7 @@ import garden_2 from "../assets/garden-2.jpg";
 import garden_3 from "../assets/garden-3.jpg";
 import garden_4 from "../assets/garden-4.jpg";
 import garden_5 from "../assets/garden-5.jpg";
-import garden_6 from "../assets/Gallery-1.jpg";
+import gallery_1 from "../assets/gallery-1.jpg";
 import garden_7 from "../assets/garden-7.jpg";
 const Gallery = () => {
     const galleryImages = [
@@ -49,7 +49,7 @@ const Gallery = () => {
         { id: 21, src: garden_3, category: "Garden" },
         { id: 22, src: garden_4, category: "Garden" },
         { id: 23, src: garden_5, category: "Garden" },
-        { id: 24, src: garden_6, category: "Garden" },
+        { id: 24, src: gallery_1, category: "Garden" },
         { id: 25, src: garden_7, category: "Garden" }
     ];
 
