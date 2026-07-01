@@ -5,6 +5,13 @@ import room_3 from "../assets/room-3.jpg";
 import room_4 from "../assets/room-4.jpg";
 import room_5 from "../assets/room-5.jpg";
 import room_6 from "../assets/room-6.jpg";
+import room_7 from "../assets/room-7.jpeg";
+import room_9 from "../assets/room-9.jpeg";
+import room_10 from "../assets/room-10.jpeg";
+import room_11 from "../assets/room-11.jpeg";
+import room_12 from "../assets/room-12.jpeg";
+import room_13 from "../assets/room-13.jpeg";
+import room_14 from "../assets/room-14.jpeg";
 import swimming_pool from "../assets/swimming_pool.jpg";
 import pool_3 from "../assets/pool-3.jpg";
 import pool_4 from "../assets/pool-4.jpg";
@@ -32,25 +39,32 @@ const Gallery = () => {
         { id: 4, src: room_4, category: "Rooms" },
         { id: 5, src: room_5, category: "Rooms" },
         { id: 6, src: room_6, category: "Rooms" },
-        { id: 7, src: swimming_pool, category: "Pool" },
-        { id: 8, src: pool_4, category: "Pool"},
-        { id: 9, src: pool_3, category: "Pool" },
-        { id: 10, src: pool_5, category: "Pool" },
-        { id: 11, src: pool_6, category: "Pool" },
-        { id: 12, src: pool_7, category: "Pool" },
-        { id: 13, src: entrance_1, category: "Entrance" },
-        { id: 14, src: entrance_2, category: "Entrance" },
-        { id: 15, src: entrance_3, category: "Entrance" },
-        { id: 16, src: entrance_4, category: "Entrance" },
-        { id: 17, src: entrance_5, category: "Entrance" },
-        { id: 18, src: entrance_6, category: "Entrance" },
-        { id: 19, src: garden_1, category: "Garden" },
-        { id: 20, src: garden_2, category: "Garden" },
-        { id: 21, src: garden_3, category: "Garden" },
-        { id: 22, src: garden_4, category: "Garden" },
-        { id: 23, src: garden_5, category: "Garden" },
-        { id: 24, src: gallery_1, category: "Garden" },
-        { id: 25, src: garden_7, category: "Garden" }
+        { id: 7, src: room_7, category: "Rooms" },
+        { id: 8, src: room_9, category: "Rooms" },
+        { id: 9, src: room_10, category: "Rooms" },
+        { id: 10, src: room_11, category: "Rooms" },
+        { id: 11, src: room_12, category: "Rooms" },
+        { id: 12, src: room_13, category: "Rooms" },
+        { id: 13, src: room_14, category: "Rooms" },
+        { id: 14, src: swimming_pool, category: "Pool" },
+        { id: 15, src: pool_4, category: "Pool"},
+        { id: 16, src: pool_3, category: "Pool" },
+        { id: 17, src: pool_5, category: "Pool" },
+        { id: 18, src: pool_6, category: "Pool" },
+        { id: 19, src: pool_7, category: "Pool" },
+        { id: 20, src: entrance_1, category: "Entrance" },
+        { id: 21, src: entrance_2, category: "Entrance" },
+        { id: 22, src: entrance_3, category: "Entrance" },
+        { id: 23, src: entrance_4, category: "Entrance" },
+        { id: 24, src: entrance_5, category: "Entrance" },
+        { id: 25, src: entrance_6, category: "Entrance" },
+        { id: 26, src: garden_1, category: "Garden" },
+        { id: 27, src: garden_2, category: "Garden" },
+        { id: 28, src: garden_3, category: "Garden" },
+        { id: 29, src: garden_4, category: "Garden" },
+        { id: 30, src: garden_5, category: "Garden" },
+        { id: 31, src: gallery_1, category: "Garden" },
+        { id: 32, src: garden_7, category: "Garden" }
     ];
 
     const [activeCategory, setActiveCategory] = useState("All");

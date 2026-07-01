@@ -1,17 +1,28 @@
 import { Carousel } from "react-responsive-carousel";
 import "react-responsive-carousel/lib/styles/carousel.min.css";
 import { FaCheckCircle } from "react-icons/fa";
+import room_5 from "../assets/room-5.jpg"
+import room_10 from "../assets/room-10.jpeg"
+import room_9 from "../assets/room-9.jpeg"
+import room_13 from "../assets/room-13.jpeg"
+import room_14 from "../assets/room-14.jpeg"
+import room_8 from "../assets/room-8.jpeg"
+import room_6 from "../assets/room-6.jpg"
 
 const rooms = [
   {
-    title: "Poolside Hut",
+    title: "Standard Cottage",
     description:
       "Experience a peaceful stay surrounded by nature. Ideal for couples looking for comfort and relaxation.",
 
     images: [
-      "./assets/rooms/pool1.jpg",
-      "./assets/rooms/pool2.jpg",
-      "./assets/rooms/pool3.jpg",
+      room_5,
+      room_6,
+      room_10,
+      room_9,
+      room_13,
+      room_14,
+      room_8
     ],
 
     amenities: [
@@ -23,51 +34,7 @@ const rooms = [
       "Hot Water",
       "Pool View",
     ],
-  },
-
-  {
-    title: "Premium Wooden Hut",
-    description:
-      "Enjoy premium interiors with extra comfort, beautiful surroundings and a memorable stay.",
-
-    images: [
-      "./assets/rooms/premium1.jpg",
-      "./assets/rooms/premium2.jpg",
-      "./assets/rooms/premium3.jpg",
-    ],
-
-    amenities: [
-      "King Size Bed",
-      "Air Conditioner",
-      "Free WiFi",
-      "Smart TV",
-      "Mini Fridge",
-      "Hot Water",
-      "Garden View",
-    ],
-  },
-
-  {
-    title: "Family Cottage",
-    description:
-      "Spacious accommodation perfect for families and groups looking for a relaxing holiday.",
-
-    images: [
-      "./assets/rooms/family1.jpg",
-      "./assets/rooms/family2.jpg",
-      "./assets/rooms/family3.jpg",
-    ],
-
-    amenities: [
-      "Attached Rooms",
-      "King Size Bed",
-      "Air Conditioner",
-      "Free WiFi",
-      "Smart TV",
-      "Mini Fridge",
-      "Hot Water",
-    ],
-  },
+  }
 ];
 
 const Rooms = () => {
